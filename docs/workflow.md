@@ -55,7 +55,7 @@ Before forwarding any request to Apache, SafeLine evaluates policies in sequence
 ## 🔄 Complete Request Flow Summary
 
 ```text
-Kali Linux Request ([https://dvwa.local](https://dvwa.local))
+Kali Linux Request (https://dvwa.local)
 → Local /etc/hosts Resolution (192.168.1.13)
 → SafeLine WAF (Port 443 TLS Termination)
     → Custom IP Deny Check
@@ -63,4 +63,5 @@ Kali Linux Request ([https://dvwa.local](https://dvwa.local))
     → Auth Gateway Check
     → Semantic Payload Inspection (SQLi / XSS)
         ├── Malicious → 403 Forbidden + Log Event
-        └── Clean     → Proxy to Apache ([http://192.168.1.13:8080](http://192.168.1.13:8080)) → DVWA / MySQL
+        └── Clean     → Proxy to Apache (http://192.168.1.13:8080) → DVWA / MySQL
+```
