@@ -139,9 +139,17 @@ SafeLine-WAF-HomeLab/
 
 ![SQL Injection Blocked](docs/images/sqli_blocked.png)
 
+### 🔹 SQL Injection Attack Log Telemetry
+
+![SQL Injection Log](docs/images/sqli_log.png)
+
 ### 🔹 HTTP Flood Defense Triggered
 
 ![HTTP Flood Blocked](docs/images/http_flood_blocked.png)
+
+### 🔹 HTTP Flood Log Telemetry
+
+![HTTP Flood Log](docs/images/http_flood_log.png)
 
 ### 🔹 WAF Authentication Gateway Prompt
 
