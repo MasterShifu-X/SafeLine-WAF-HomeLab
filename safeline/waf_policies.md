@@ -1,5 +1,3 @@
-### `safeline/waf_policies.md`
-```markdown
 # 🛡️ SafeLine WAF Policy Configuration
 
 Summary of defensive rules configured and validated in SafeLine WAF (`https://192.168.1.13:9443`).
